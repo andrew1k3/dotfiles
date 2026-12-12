@@ -21,5 +21,9 @@ alias cpu="top"
 alias myip="curl -4 ifconfig.me"
 alias path='echo $PATH | tr ":" "\n"'
 alias reload="source ~/.zshrc"
+alias sudo='sudo '
 
 alias vim="nvim"
+alias v="vim"
+
+alias pm="pacman"

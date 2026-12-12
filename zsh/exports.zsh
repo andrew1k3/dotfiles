@@ -1,6 +1,6 @@
 # Start an SSH agent if one isn't running
 if [[ -z "$SSH_AUTH_SOCK" ]] || ! ssh-add -l &>/dev/null; then
-	eval "$(ssh-agent -s)"
+	eval "$(ssh-agent -s > /dev/null)"
 fi
 
 export EDITOR="nvim"
